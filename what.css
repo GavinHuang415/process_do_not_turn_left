@@ -1,0 +1,53 @@
+@charset "utf-8";
+
+body {
+	background-color: black;
+	text-align: center;
+	position: relative;
+    z-index: 0;
+}
+h1   {
+	text-align: center;
+	color: #00FF41;
+	font-family: courier;
+	font-size: 200%
+}
+ul   {
+	text-align: center;
+	color: #00FF41;
+	font-family: Wingdings;
+	font-size: 200%
+    margin: 0;
+    padding: 0;
+}
+p   {
+	text-align: center;
+	color: #00FF41;
+	font-family: courier;
+	font-size: 150%;
+/*	border: 2px solid powderblue;*/
+}
+h2   {
+	text-align: center;
+	color: #00FF41;
+	font-family: courier;
+	font-size: 150%;
+/*	border: 2px solid powderblue;*/
+}
+a.help_him {
+    color: #00FF41;
+}
+
+.help_him {
+  font-family: monospace;
+  display: inline-block;
+  animation: mc-shake 0.08s infinite;
+}
+
+@keyframes mc-shake {
+  0% { transform: translate(0, 0); opacity: 1; }
+  25% { transform: translate(-1px, 1px); opacity: 0.7; }
+  50% { transform: translate(1px, -1px); opacity: 1; }
+  75% { transform: translate(-1px, -1px); opacity: 0.9; }
+  100% { transform: translate(1px, 1px); opacity: 1; }
+}
